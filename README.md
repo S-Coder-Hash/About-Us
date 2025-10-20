@@ -1,4 +1,4 @@
-<h1 align="center">Hello there 👋, I'm Soumya Kundu.</h1>
+<h1 align="center">Hello 👋, I'm Soumya Kundu.</h1>
 <h3 align="center">Creating Seamless, Scalable, and Secure Web Applications.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=s-coder-hash&label=Profile%20views&color=0e75b6&style=flat" alt="s-coder-hash" /> </p>
